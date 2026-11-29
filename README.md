@@ -31,14 +31,13 @@ Run on Mac OS using command
 sh install.sh
 ```
 
-Also configure in plot_signal.py
+Before installing, copy `config.example.py` to `config.py` and fill in your WLAN, MQTT broker and Kubios Cloud credentials:
 
 ```
-SSID = "**********"
-PASSWORD = "**********"
-BROKER_IP = "***********"
+cp config.example.py config.py
 ```
-according to your own credentials
+
+`config.py` is listed in `.gitignore`, so the credentials stay on your machine and are installed to the Pico together with the code.
 
 ## Pull submodule updates
 
